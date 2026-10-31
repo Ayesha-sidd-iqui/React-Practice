@@ -1,0 +1,19 @@
+.logs-container {
+  padding: 20px;
+}
+
+.logs-container h2 {
+  margin: 0;
+  color: #333;
+}
+
+.logs-subtitle {
+  color: #777;
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+
+.activity-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+}

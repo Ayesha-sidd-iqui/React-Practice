@@ -1,0 +1,134 @@
+.signup {
+  max-width: 1000px;
+  margin: 60px auto;
+  display: flex;
+  background: #FAF6F0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(83, 50, 0, 0.08);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.signup-img {
+  width: 50%;
+  background: #f3efe6;
+}
+
+.signup-img img {
+  width: 100%;
+  height: 100%;
+  min-height: 520px;
+  object-fit: cover;
+  display: block;
+}
+
+.signup-content {
+  width: 50%;
+  padding: 45px 40px;
+  background: #ffffff;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.signup-content h2 {
+  text-align: center;
+  color: #533200;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  font-size: 38px;
+  letter-spacing: 0.5px;
+  margin: 0 0 8px;
+}
+
+.signup-content > p {
+  text-align: center;
+  margin: 0 0 25px;
+  color: #8C6A34;
+  font-size: 14px;
+}
+
+
+.signup-content .ant-form {
+  text-align: left;
+}
+
+.signup-content .ant-form-item-label > label {
+  color: #533200;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+
+.signup-content .ant-form-item-required::before {
+  content: '*';
+  display: inline-block;
+  margin-right: 4px;
+  color: #ff4d4f;
+}
+
+.signup-content .ant-input,
+.signup-content .ant-input-affix-wrapper {
+  border-color: #e6dcc8;
+  border-radius: 8px;
+  background: #fffdf9;
+}
+
+
+.signup-content .ant-input-affix-wrapper > .ant-input {
+  background: transparent;
+}
+
+.signup-content .ant-input:hover,
+.signup-content .ant-input-affix-wrapper:hover {
+  border-color: #A67C32;
+}
+
+
+.signup-content .ant-form-item-has-error .ant-input,
+.signup-content .ant-form-item-has-error .ant-input-affix-wrapper {
+  border-color: #ff4d4f;
+}
+.signup-content .ant-form-item-explain-error {
+  text-align: left;
+  color: #ff4d4f;
+  font-size: 13px;
+}
+
+.signup-content .ant-btn-primary {
+  height: 46px;
+  width: 100%;
+  background: linear-gradient(135deg, #c29f2e, #8B6914, #533200);
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.signup-content .ant-btn-primary:hover {
+  background: linear-gradient(135deg, #A67C32, #8B6914);
+}
+
+.login-link {
+  margin: 20px 0 0;
+  font-size: 14px;
+  text-align: center;
+  color: #7a6241;
+}
+
+.login-link a {
+  color: #533200;
+  font-weight: 700;
+  margin-left: 4px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.login-link a:hover {
+  color: #D4AF37;
+  text-decoration: underline;
+}

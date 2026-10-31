@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+#top-bar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+  min-height: 50px;
+
+  padding: 8px 50px;
+
+  
+  background: #f4efe9; 
+  border-bottom: 1px solid #e2dad0;
+}
+
+
+.left-element {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 18px;
+}
+
+#brand-tag {
+  text-decoration: none;
+  color: #222222;
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  position: relative;
+  top: 8px;
+    text-shadow:
+    2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.divider {
+  color: #b8ac9e;
+  font-size: 14px;
+}
+
+#email,
+#number {
+  margin: 0;
+  text-decoration: none;
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: #524a43;
+  transition: color 0.2s ease;
+}
+
+#email:hover {
+  color: #a38260;
+}
+
+
+.right-element {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+#language,
+#currency {
+  background: transparent;
+  border: none;
+  outline: none;
+
+  color: #524a43;
+
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+
+  cursor: pointer;
+}
+
+#language option,
+#currency option {
+  background: #ffffff;
+  color: #332d29;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #524a43;
+
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #a38260;
+}
+
+

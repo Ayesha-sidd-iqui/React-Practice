@@ -1,0 +1,25 @@
+.admin-header {
+  background: #ffffff;
+  height: 64px; /* Header ki fixed height */
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f0f0f0;
+  flex-shrink: 0; 
+}
+
+.header-search {
+  width: 250px;
+  border-radius: 6px;
+}
+
+.admin-profile {
+  cursor: pointer;
+  font-weight: 500;
+  color: #333;
+}
+
+.admin-avatar {
+  background-color: #d4b293;
+}

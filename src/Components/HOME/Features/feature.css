@@ -1,0 +1,123 @@
+.features-section {
+  width: 95%;
+  min-height: 130px;
+  margin: 40px auto;
+  padding: 40px 30px;
+  border-radius: 24px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  background: linear-gradient(110deg, #eee3d7 0%, #dfd0c0 35%, #cbb8a4 68%, #b49b83 100%);
+  box-shadow: 0 14px 40px rgba(72, 53, 38, 0.14);
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 15px 28px;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.feature-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 10%;
+  width: 1px;
+  height: 80%;
+  background: rgba(101, 73, 49, 0.2);
+}
+
+.feature-icon {
+  width: 66px;
+  height: 66px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 28px;
+  color: #725136;
+  background: linear-gradient(145deg, #fffaf4 0%, #eadccd 100%);
+  border: 1px solid rgba(126, 91, 61, 0.16);
+  box-shadow: 0 8px 20px rgba(78, 57, 40, 0.13);
+  transition: transform 0.3s ease;
+}
+
+.feature-content h3 {
+  margin: 0 0 6px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: #3d3027;
+}
+
+.feature-content p {
+  margin: 0;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #76675a;
+}
+
+.feature-item:hover {
+  transform: translateY(-4px);
+}
+
+.feature-item:hover .feature-icon {
+  transform: scale(1.08);
+  color: #604329;
+}
+
+.feature-item:hover h3 {
+  color: #765337;
+}
+
+@media (max-width: 1100px) {
+  .features-section {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .feature-item:nth-child(2)::after {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .features-section {
+    width: 94%;
+    margin: 40px auto;
+    padding: 15px 20px;
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .feature-item {
+    padding: 18px 0;
+  }
+
+  .feature-item:not(:last-child)::after {
+    top: auto;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 1px;
+  }
+
+  .feature-icon {
+    width: 54px;
+    height: 54px;
+    font-size: 24px;
+  }
+
+  .feature-content h3 {
+    font-size: 20px;
+  }
+
+  .feature-content p {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,342 @@
+
+.footer {
+  width: 100%;
+  background:
+    linear-gradient(
+      120deg,
+      #2b2521 0%,
+      #332b25 50%,
+      #27211d 100%
+    );
+
+  color: #f3e9de;
+  font-family: Arial, sans-serif;
+}
+
+
+/* ===============================
+   MAIN FOOTER
+================================ */
+
+.footer-container {
+  max-width: 1250px;
+  margin: auto;
+
+  padding: 38px 30px 32px;
+
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 38px;
+}
+
+
+/* ===============================
+   LOGO
+================================ */
+
+.footer-logo {
+  font-size: 27px;
+  font-weight: 700;
+
+  margin: 0 0 17px;
+
+  letter-spacing: 3px;
+
+  color: #f7eee5;
+
+  font-family: Georgia, serif;
+}
+
+
+/* ===============================
+   SEARCH
+================================ */
+
+.search {
+  display: flex;
+
+  width: 100%;
+  max-width: 330px;
+
+  height: 40px;
+
+  background: #3a312b;
+
+  border: 1px solid #5a4b40;
+
+  border-radius: 5px;
+
+  overflow: hidden;
+
+  margin-bottom: 17px;
+}
+
+
+.search input {
+  width: 65%;
+
+  border: none;
+  outline: none;
+
+  padding: 0 13px;
+
+  font-size: 12px;
+
+  background: transparent;
+
+  color: #fff;
+}
+
+
+.search input::placeholder {
+  color: #a99c91;
+}
+
+
+.search button {
+  width: 35%;
+
+  border: none;
+
+  background: #b58b69;
+
+  color: #fff;
+
+  font-size: 12px;
+
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+
+.search button:hover {
+  background: #c39a76;
+}
+
+
+/* ===============================
+   CONTACT
+================================ */
+
+.contact-info {
+  color: #b9ada2;
+
+  font-size: 12px;
+
+  line-height: 20px;
+}
+
+
+.contact-info p:first-child {
+  color: #d2a77f;
+
+  font-weight: 600;
+
+  margin-bottom: 3px;
+}
+
+
+/* ===============================
+   COLUMNS
+================================ */
+
+.footer-column h3 {
+  font-family: Georgia, serif;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  margin: 3px 0 17px;
+
+  color: #f5ece3;
+}
+
+
+.footer-column ul {
+  list-style: none;
+
+  padding: 0;
+  margin: 0;
+}
+
+
+.footer-column ul li {
+  margin-bottom: 9px;
+}
+
+
+.footer-column ul li a {
+  text-decoration: none;
+
+  color: #afa39a;
+
+  font-size: 12px;
+
+  transition: 0.2s ease;
+}
+
+
+.footer-column ul li a:hover {
+  color: #d4aa82;
+}
+
+
+/* ===============================
+   BOTTOM BAR
+================================ */
+
+.footer-bottom {
+  width: 100%;
+
+  background: #211c19;
+
+  border-top: 1px solid #3d342e;
+
+  min-height: 46px;
+}
+
+
+.bottom-container {
+  max-width: 1250px;
+
+  margin: auto;
+
+  padding: 0 30px;
+
+  min-height: 46px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+
+.bottom-container p {
+  color: #81766e;
+
+  font-size: 11px;
+
+  margin: 0;
+}
+
+
+/* ===============================
+   SOCIAL ICONS
+================================ */
+
+.social-icons {
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+}
+
+
+.social-icons a {
+  width: 27px;
+  height: 27px;
+
+  border-radius: 50%;
+
+  background: #a97d5b;
+
+  color: #fff;
+
+  text-decoration: none;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  font-size: 10px;
+
+  transition: 0.25s ease;
+}
+
+
+.social-icons a:hover {
+  background: #c09570;
+
+  transform: translateY(-2px);
+}
+
+
+/* ===============================
+   TABLET
+================================ */
+
+@media (max-width: 992px) {
+
+  .footer-container {
+    grid-template-columns: 1.5fr 1fr 1fr;
+
+    gap: 30px;
+
+    padding: 35px 25px 28px;
+  }
+
+  .brand-column {
+    grid-column: span 3;
+  }
+}
+
+
+/* ===============================
+   MOBILE
+================================ */
+
+@media (max-width: 576px) {
+
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+
+    gap: 25px 18px;
+
+    padding: 32px 20px 25px;
+  }
+
+  .brand-column {
+    grid-column: span 2;
+  }
+
+  .footer-logo {
+    font-size: 25px;
+  }
+
+  .search {
+    max-width: 100%;
+  }
+
+  .footer-column h3 {
+    font-size: 14px;
+
+    margin-bottom: 15px;
+  }
+
+  .footer-column ul li {
+    margin-bottom: 8px;
+  }
+
+  .footer-column ul li a {
+    font-size: 11px;
+  }
+
+  .bottom-container {
+    padding: 10px 20px;
+
+    min-height: 50px;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    text-align: center;
+  }
+}
+

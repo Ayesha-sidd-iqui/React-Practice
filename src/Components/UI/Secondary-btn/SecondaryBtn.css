@@ -1,0 +1,19 @@
+
+.btn-secondary {
+  background-color: transparent;
+  color: #332d29;
+  border: 1px solid #332d29;
+  padding: 12px 24px;
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #332d29;
+  color: #f6f1eb;
+}

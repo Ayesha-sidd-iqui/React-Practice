@@ -1,0 +1,78 @@
+.review-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.review-subtitle {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: #8c7355;
+  text-transform: uppercase;
+}
+
+.review-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  color: #2b2520;
+  margin: 8px 0 0;
+}
+
+.review-card {
+  background-color: #faf6f0;
+  border-radius: 4px;
+  padding: 20px;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(43, 37, 32, 0.03);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.review-rate {
+  font-size: 14px;
+  color: #9c7a59;
+  margin-bottom: 10px;
+}
+
+.review-comment {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 13px;
+  color: #5c5247;
+  font-weight: 300;
+  line-height: 1.6;
+  margin: 0 0 16px;
+  max-height: 110px;
+  overflow-y: auto;
+  padding-right: 6px;
+  word-break: break-word;
+}
+
+.review-comment::-webkit-scrollbar {
+  width: 4px;
+}
+
+.review-comment::-webkit-scrollbar-thumb {
+  background-color: #9c7a59;
+  border-radius: 10px;
+}
+
+.client-info {
+  margin-top: auto;
+}
+
+.client-info h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2b2520;
+  margin: 0;
+}
+
+.client-info span {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 11px;
+  color: #8c7355;
+  letter-spacing: 1px;
+}

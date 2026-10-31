@@ -1,0 +1,123 @@
+.deals-page-container {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.products-grid-section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 16px;
+
+
+}.deals-header {
+  width: 94%;
+  max-width: 1400px;
+  min-height: 440px;
+  margin: 40px auto 20px;
+  display: flex;
+  align-items: center;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: #eee3d7;
+  background-image: linear-gradient(90deg, #f1e9df 0%, #f1e9df 30%, rgba(241, 233, 223, 0.85) 
+  42%, rgba(241, 233, 223, 0.4) 55%, rgba(241, 233, 223, 0) 68%), url('../../../assets/deals.jpg');
+  background-size: cover;
+  background-position: right 10%;
+  background-repeat: no-repeat;
+}
+
+.deals-header-text {
+  max-width: 480px;
+  padding: 40px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.deals-tag-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.deals-tag {
+  width: 12px;
+  height: 28px;
+  background-color: #8c7355;
+  border-radius: 3px;
+}
+
+.deals-label {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #8c7355;
+}
+
+.deals-title {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1.1;
+  color: #2b2520;
+}
+
+.deals-subtitle {
+  margin: 0;
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: #5c5247;
+}
+
+.deals-subtitle strong {
+  font-weight: 600;
+  color: #8c7355;
+}
+
+
+
+@media (max-width: 992px) {
+  .deals-header {
+    min-height: 380px;
+  }
+
+  .deals-header-text {
+    padding: 30px 40px;
+  }
+
+  .deals-title {
+    font-size: 44px;
+  }
+}
+
+@media (max-width: 600px) {
+  .deals-header {
+    min-height: 320px;
+    background-image: linear-gradient(90deg, rgba(241, 233, 223, 0.95) 0%, rgba(241, 233, 223, 0.85) 100%), url('../../../assets/deals.jpg');
+  }
+
+  .deals-header-text {
+    max-width: 100%;
+    padding: 24px 20px;
+  }
+
+  .deals-title {
+    font-size: 34px;
+  }
+
+  .deals-subtitle {
+    font-size: 14px;
+  }
+
+  .deals-btn {
+    padding: 14px 30px;
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,83 @@
+.contact-wrap {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fdfbf7;
+}
+
+.contact-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: center;
+  background: #f5efe6;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.contact-left, .contact-right {
+  flex: 1;
+  min-width: 280px;
+}
+
+.contact-left h2 {
+  color: #2c221e;
+  margin-bottom: 10px;
+}
+
+.contact-left p {
+  color: #7a6a5d;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.form-row > * {
+  flex: 1;
+}
+
+
+.custom-input, 
+.ant-input-textarea textarea {
+  border-radius: 6px ;
+  background-color: #fff ;
+  border-color: #e6dec5 ;
+}
+
+.custom-input:focus, 
+.custom-input:hover,
+.ant-input-textarea textarea:focus,
+.ant-input-textarea textarea:hover {
+  border-color: #8c6d53 ;
+  box-shadow: none ;
+}
+
+.submit-btn {
+  background-color: #8c6d53 ;
+  border-color: #8c6d53 ;
+  border-radius: 6px ;
+  width: 160px;
+  height: 45px;
+  font-weight: 500;
+  box-shadow: none ;
+}
+
+.submit-btn:hover,.ant-btn.ant-btn-color-primary:hover ,
+.ant-color-primary-bg-hover
+  {
+color: white;
+   background-color: #e0b999 ;
+}
+
+.contact-right img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+}

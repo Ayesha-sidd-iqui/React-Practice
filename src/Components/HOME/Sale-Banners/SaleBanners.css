@@ -1,0 +1,80 @@
+.hero-banners {
+  width: 90%;
+ 
+  margin: 60px auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.hero-banner {
+  position: relative;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  border-radius: 14px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.banner-content {
+  padding: 30px 50px;
+}
+
+.banner-small-text {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #222;
+}
+
+.banner-content h2 {
+  margin: 0;
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #111;
+}
+
+.banner-description {
+  margin: 14px 0 20px;
+  font-size: 17px;
+  color: #131313;
+}
+
+
+
+@media (max-width: 992px) {
+  .hero-banners {
+    gap: 20px;
+  }
+
+  .hero-banner {
+    min-height: 260px;
+  }
+
+  .banner-content {
+    padding: 20px 30px;
+  }
+
+  .banner-content h2 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 700px) {
+  .hero-banners {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-banner {
+    min-height: 280px;
+  }
+
+  .banner-content h2 {
+    font-size: 28px;
+  }
+}

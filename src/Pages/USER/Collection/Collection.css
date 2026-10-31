@@ -1,0 +1,38 @@
+.shop-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 16px;
+}
+
+.shop-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 20px 0;
+  padding: 12px 16px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.shop-count {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.shop-control span {
+  margin-right: 6px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.select-small {
+  width: 75px;
+}
+
+.select-large {
+  width: 150px;
+}

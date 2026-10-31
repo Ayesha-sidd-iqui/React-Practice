@@ -1,0 +1,15 @@
+#error-img{
+  
+    width:700px;
+    height:400px;
+    margin: 20px 300px;
+    align-items: center;
+    text-align: center;
+}
+#error-img img{
+  
+    width:600px;
+ 
+    object-position: center;
+    object-fit: cover;
+}

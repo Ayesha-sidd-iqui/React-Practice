@@ -1,0 +1,292 @@
+/* poore page ka background */
+.cart-page {
+  background: linear-gradient(180deg, #fbf7ef 0%, #f3ebdd 100%);
+  min-height: 100vh;
+  padding: 40px 20px 70px;
+}
+
+/* beech mein rakhne ke liye */
+.cart-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ---------- upar ka heading ---------- */
+.cart-page-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.cart-page-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 15px;
+  background: #c5a267;
+  color: white;
+  font-size: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 18px rgba(197, 162, 103, 0.4);
+}
+
+.cart-page-top h2 {
+  margin: 0;
+  font-size: 28px;
+  color: #2d2421;
+}
+
+.cart-page-top p {
+  margin: 0;
+  color: #8a7968;
+}
+
+/* ---------- safed dabba jisme har cheez rakhi hai ---------- */
+.cart-box {
+  background: white;
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 30px rgba(120, 90, 40, 0.1);
+}
+
+.cart-box h3 {
+  font-size: 18px;
+  color: #2d2421;
+  margin: 0 0 18px;
+}
+
+/* 1, 2, 3 wala gol number */
+.cart-step {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  border-radius: 50%;
+  background: #f5ecdc;
+  color: #c5a267;
+  font-size: 14px;
+  margin-right: 8px;
+}
+
+.cart-second-title {
+  margin-top: 30px !important;
+}
+
+/* "Cart Items" aur "Clear Cart" button ek line mein */
+.cart-box-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.cart-box-top h3 {
+  margin: 0;
+}
+
+.cart-empty {
+  text-align: center;
+  padding: 40px;
+  color: gray;
+}
+
+/* ---------- ek item ki row ---------- */
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 16px 0;
+  border-bottom: 1px solid #f3ece0;
+}
+
+.cart-item-img {
+  width: 85px;
+  height: 85px;
+  object-fit: cover;
+  border-radius: 14px;
+  background: #f5ecdc; /* pic load hone se pehle yeh rang dikhega */
+}
+
+/* flex: 1 se naam wali jagah bachi hui saari jagah le leti hai */
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-name {
+  font-weight: bold;
+  font-size: 16px;
+  color: #2d2421;
+  margin: 0 0 5px;
+}
+
+/* chhota sa rang aur size ka label */
+.cart-tag {
+  display: inline-block;
+  background: #f5ecdc;
+  color: #8a6d3b;
+  font-size: 12px;
+  padding: 2px 10px;
+  border-radius: 20px;
+  margin-right: 6px;
+}
+
+.cart-price {
+  color: #c5a267;
+  font-weight: bold;
+  margin: 6px 0 0;
+}
+
+.cart-item-total {
+  font-weight: bold;
+  font-size: 16px;
+  width: 65px;
+  text-align: right;
+  margin: 0;
+}
+
+/* ---------- promo code ---------- */
+.cart-promo {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 2px dashed #eee3d0;
+}
+
+.cart-promo .ant-input {
+  height: 42px;
+}
+
+.cart-promo-btn {
+  height: 42px;
+  background: #f5ecdc;
+  border-color: #f5ecdc;
+  color: #a8854a;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+/* ---------- hisaab ka box ---------- */
+.cart-summary {
+  background: #fffaf0;
+}
+
+.cart-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  color: #68594e;
+}
+
+.cart-green {
+  color: #2f9e44;
+}
+
+.cart-total {
+  font-size: 22px;
+  font-weight: bold;
+  color: #c5a267;
+  border-top: 1px solid #eadfca;
+  padding-top: 14px;
+  margin-bottom: 0;
+}
+
+/* ---------- form ke input ---------- */
+.cart-form .ant-input-affix-wrapper,
+.cart-form .ant-input,
+.cart-form .ant-select-selector,
+.cart-form .ant-input-number {
+  border-radius: 10px !important;
+}
+
+.cart-form .ant-input-affix-wrapper,
+.cart-form .ant-select-selector {
+  padding-top: 7px !important;
+  padding-bottom: 7px !important;
+}
+
+.cart-form .ant-form-item-label label {
+  font-weight: 600;
+  color: #4a3b32;
+}
+
+/* ---------- shipping aur payment ke dabbe ---------- */
+.cart-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+/* har option ek dabba ban jata hai */
+.cart-choice {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 0 !important;
+  padding: 12px 15px;
+  border: 2px solid #eee3d0;
+  border-radius: 12px;
+}
+
+/* radio ke saath wala text poori chaudai le */
+.cart-choice > span:last-child {
+  flex: 1;
+}
+
+.cart-choice-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-choice-row b {
+  display: block;
+  color: #2d2421;
+}
+
+.cart-choice-row small {
+  color: gray;
+}
+
+.cart-choice-row em {
+  font-style: normal;
+  font-weight: bold;
+}
+
+/* jo option chuna ho wo sunehri ho jaye */
+.cart-choice.ant-radio-wrapper-checked {
+  border-color: #c5a267;
+  background: #fffaf0;
+}
+
+/* ---------- order button ---------- */
+.cart-order-btn {
+  height: 52px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #c5a267, #b08d51);
+  box-shadow: 0 8px 18px rgba(197, 162, 103, 0.4);
+}
+
+.cart-order-btn:hover {
+  background: linear-gradient(135deg, #b08d51, #9a773f) !important;
+}
+
+/* ---------- order ke popup ka dabba ---------- */
+.cart-order-box {
+  background: #fffaf0;
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.cart-order-box p {
+  margin: 6px 0;
+}

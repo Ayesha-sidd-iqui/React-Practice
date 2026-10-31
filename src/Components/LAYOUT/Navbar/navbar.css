@@ -1,0 +1,73 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* TOP BAR */
+#top-bar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 60px;
+
+  /* Hero image ke warm ivory/beige background se exact match */
+  background-color: #f6f1eb;
+  border-bottom: 1px solid #e7ded5;
+}
+
+/* LEFT SIDE */
+.left-element {
+  display: flex;
+  align-items: center;
+
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  color: #4a423b;
+}
+
+/* RIGHT SIDE */
+.right-element {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+#email,
+#number {
+  margin: 0;
+  text-decoration: none;
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  color: #4a423b;
+  transition: color 0.2s ease;
+}
+
+#email:hover {
+  color: #9c7a59;
+}
+
+.divider {
+  color: #c4b8ab;
+  font-size: 12px;
+}
